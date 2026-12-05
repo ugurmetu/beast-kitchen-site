@@ -6,39 +6,104 @@
   <title>Beast Kitchen Privacy Policy</title>
   <style>
     body { font: 16px/1.6 -apple-system, system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 1.5rem 1rem; color: #1d2a24; background: #f6f3ec; }
-    h1, h2 { color: #17352b; line-height: 1.25; }
+    h1, h2, h3 { color: #17352b; line-height: 1.25; }
     a { color: #943a16; }
   </style>
 </head>
 <body>
 <main>
   <h1>Beast Kitchen Privacy Policy</h1>
-  <p>Last updated <time datetime="2026-11-24">November 24, 2026</time>. Uğur Kılıç publishes Beast Kitchen.</p>
+  <p>Last updated <time datetime="2026-12-05">December 5, 2026</time>.</p>
+  <p>This policy explains what the Beast Kitchen iPhone app ("Beast Kitchen", "we") does with your information. Beast Kitchen is a weekly meal-prep app. Most of it works on your iPhone. Two Premium features, Fridge Scan and Coach, go online only after you allow it.</p>
+
+  <h2>In short</h2>
+  <ul>
+    <li>There is no sign-up. We do not ask for your name, email, or phone number.</li>
+    <li>Your kitchen profile, plans, meal log, weight, and chat history stay on your iPhone.</li>
+    <li>Fridge Scan and Coach send only what is described below, and only after you tap Allow.</li>
+    <li>Our server keeps request records and usage counts. It does not keep your photos or messages after a request is done.</li>
+    <li>No ads. No tracking across other companies' apps or websites. We do not sell personal information.</li>
+  </ul>
 
   <h2>What stays on your iPhone</h2>
-  <p>Beast Kitchen v2 works without a Beast Kitchen account. Your kitchen profile, including any body weight you enter, and your shopping lists, prep progress, timers, fridge and freezer records, meals eaten, and prep history are stored on your iPhone. The app uses weight and your goal on the phone to estimate a daily protein target. The app's own feature-use counters also stay on your phone. The optional online features share the specific information described below.</p>
-
-  <h2>Optional online coach and Fridge Scan</h2>
-  <p>When online features are available, the app asks permission separately for scanning photos and choosing meals online. You can type ingredients and build a Box on your phone. In <strong>You → Help &amp; settings → Reset AI permissions</strong>, you can clear your choices so the app asks again before a future online request.</p>
+  <p>The app stores these on your iPhone:</p>
   <ul>
-    <li><strong>Fridge Scan.</strong> Take a photo or choose one from your library. After you allow sharing, the app sends a smaller JPEG copy to our Supabase function. The function sends the image to OpenAI or Anthropic, depending on which service is configured, to identify ingredients. The app shows a list you can check and edit. Use a photo of the food and keep people, addresses, and documents out of it.</li>
-    <li><strong>Choose meals online.</strong> With your permission, the app sends your meal-planning goal, weekly budget if entered, number of people, available equipment, foods to avoid, any confirmed ingredients, and a shortlist of recipes to our Supabase function. The AI provider receives your goal and the shortlist to suggest three recipes. Your body weight, photo, and meal log are outside this request.</li>
-    <li><strong>Request records.</strong> Supabase receives a randomly generated installation ID and request ID and, when available, your RevenueCat App User ID. We use these to check Premium and enforce usage limits. Our coach database stores request and installation IDs, the type and timing of requests, processing counts and estimated costs, and a coded version of the RevenueCat ID with subscription-access information where applicable. Our coach function does not save photos, request text, or AI replies in the coach database.</li>
+    <li>Your kitchen profile: goal, number of people, cooking experience, foods to avoid, equipment, and prep day.</li>
+    <li>Body weight and weigh-ins, if you enter them. The app uses your weight and goal to estimate a daily protein target.</li>
+    <li>Prep plans, shopping lists, prep progress, timers, fridge and freezer records, meals you log, favorites, and prep history.</li>
+    <li>Your Coach conversation (kept for up to 30 days) and the preferences Beast remembers about you.</li>
+    <li>Simple feature-use counters, such as how often a screen was opened. These stay on your iPhone. The app has no analytics service.</li>
   </ul>
-  <p>The AI provider processes the image or meal details to answer the request. Its handling and retention can depend on the service and its settings. Supabase hosts the function and database. See the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>, and <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</p>
+  <p>Like other app data, this can be included in your iPhone or iCloud backup.</p>
 
-  <h2>Subscriptions and purchases</h2>
-  <p>Apple handles checkout, payment, and subscription management. We do not receive your card details. RevenueCat checks access to Premium and restores purchases. It receives purchase and subscription information, a randomly assigned app user ID, and technical details such as an Apple vendor device identifier when available and the app and iOS versions. Our coach may ask RevenueCat to verify Premium using that app user ID. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+  <h2>Online features</h2>
+  <p>Fridge Scan and Coach are Premium features. They run through our server on Supabase and an AI provider. Each one asks for your permission before it sends anything.</p>
 
-  <h2>Notifications, sharing, and ads</h2>
-  <p>If you allow notifications, your iPhone schedules prep timers, prep-day reminders, and fridge reminders on the device. You can turn them off under <strong>Settings → Notifications → Beast Kitchen</strong>.</p>
-  <p>When you open a Walmart product search, your browser sends the item name to Walmart. If you share a Box, you choose where to send it using the iPhone share sheet. Those services apply their own privacy policies. Beast Kitchen does not sell personal information, display ads, or use your information to track you across other companies' apps or websites.</p>
+  <h3>Your anonymous online account</h3>
+  <p>The first time you use an online feature, start a purchase, or restore purchases, the app creates an anonymous account with Supabase Auth. It has a random ID and no name, email, or phone number. Its sign-in token is kept in your iPhone Keychain. The same random ID is used as your RevenueCat customer ID, so our server can check that your Premium subscription is active.</p>
 
-  <h2>Deleting data and contacting us</h2>
-  <p><strong>You → Help &amp; settings → Start over</strong> clears your kitchen profile and records in the app. Deleting the app removes its local kitchen data from that iPhone. A local reset or uninstall does not cancel an Apple subscription or remove records already held by our service providers.</p>
-  <p>To ask about, correct, or request deletion of online records, including coach usage records or RevenueCat subscription records, email <a href="mailto:truespanmedia@gmail.com">truespanmedia@gmail.com</a>. Tell us which feature you used so we can help identify the relevant records. We use your email and the details you provide to answer and handle your request. Apple handles its own payment records. Please leave out passwords, payment details, and sensitive photos.</p>
+  <h3>Fridge Scan</h3>
+  <p>You take a photo or choose one from your library. The app makes a smaller JPEG copy. After you tap Allow, it sends that copy to our server. The server sends it to the AI provider to list the ingredients it sees. You can check and edit the list. Please photograph only food. Keep people, addresses, and documents out of the photo.</p>
+
+  <h3>Coach chat</h3>
+  <p>Some Coach replies are made on your iPhone. When Coach needs the AI, and after you tap Allow, the app sends:</p>
+  <ul>
+    <li>your question (text only, up to 1,200 characters);</li>
+    <li>up to 12 recent chat messages, shortened;</li>
+    <li>up to 8 preferences Beast remembers about you;</li>
+    <li>a short kitchen summary: your goal, foods to avoid, equipment, prep day and streak, recent cooks, favorites, ready meals, and how many meals you logged today;</li>
+    <li>your protein target and the protein you logged today (your body weight itself is not sent);</li>
+    <li>a shortlist of recipes from the app that fit your kitchen.</li>
+  </ul>
+  <p>Coach does not send photos.</p>
+
+  <h3>AI providers</h3>
+  <p>Our server uses one AI provider at a time: OpenAI (Responses API, with storage of the response turned off) or Anthropic (Messages API). The provider processes the request to answer it. Its own retention rules apply under its API terms. See the <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a> and the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>.</p>
+
+  <h3>What our server keeps</h3>
+  <ul>
+    <li>Your anonymous account ID and its sign-in sessions.</li>
+    <li>For each request: request ID, feature used, time, and status.</li>
+    <li>A usage record with token counts and estimated cost. We use it to enforce daily and monthly limits.</li>
+    <li>Subscription status from RevenueCat: whether Premium is active, its end date, whether it is a trial, and coded (hashed) purchase identifiers.</li>
+    <li>A coded (hashed) version of your network address, used only for short-term speed limits. These short-lived records are deleted automatically.</li>
+  </ul>
+  <p>Photos, messages, and kitchen summaries exist on our server only while a request is processed. A finished reply is held for up to 10 minutes so the app can collect it after a dropped connection. After that it expires and can no longer be read. Supabase hosts the server and database. See the <a href="https://supabase.com/privacy">Supabase Privacy Policy</a>.</p>
+
+  <h3>Turning sharing off</h3>
+  <ul>
+    <li>In Coach, tap the <strong>…</strong> button (Coach options), then <strong>Turn sharing off</strong>.</li>
+    <li>Go to <strong>Progress → Settings (gear icon) → Privacy &amp; data → Reset data sharing permissions</strong>. This turns Coach sharing off and clears your Fridge Scan choice, so the app asks again next time.</li>
+  </ul>
+
+  <h2>Subscriptions</h2>
+  <p>Apple handles checkout, payment, and subscription management. We never see your card details. RevenueCat checks Premium access and restores purchases. RevenueCat receives purchase and subscription information, your random customer ID, and technical details such as the app and iOS versions and an Apple vendor device identifier. Our server asks RevenueCat to confirm Premium, and RevenueCat sends our server subscription updates. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+
+  <h2>iPhone permissions and other services</h2>
+  <ul>
+    <li><strong>Notifications.</strong> If you allow them, your iPhone schedules prep timers, prep-day, shopping and planning reminders, eat-by and thaw reminders, and a reminder before a free trial ends. All are scheduled on your iPhone. The app does not use push notifications from a server. Turn them off in iPhone <strong>Settings → Notifications → Beast Kitchen</strong>.</li>
+    <li><strong>Calendar.</strong> If you tap <strong>Add to Calendar</strong>, the app writes "Shop for prep" and "Beast Kitchen prep" events to your iPhone calendar. Your calendar app and any calendar account it syncs with store them.</li>
+    <li><strong>Camera and photos.</strong> Used only when you pick a photo for Fridge Scan.</li>
+    <li><strong>Walmart.</strong> If you tap a Walmart link on a shopping list, your browser opens a Walmart search for that item name. Walmart's privacy policy applies.</li>
+    <li><strong>Sharing.</strong> If you share a shopping list or a prep card, you choose where it goes with the iPhone share sheet.</li>
+    <li><strong>Ratings.</strong> The app may show Apple's standard rating prompt. Apple handles it.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>Progress → Settings → Privacy &amp; data → Delete my kitchen data</strong> removes your profile, meal log, prep history, Coach conversation, and saved preferences from your iPhone. It also resets sharing permissions.</li>
+    <li><strong>Progress → Settings → What Beast remembers</strong> lets you review and forget saved preferences.</li>
+    <li>In Coach, <strong>… → Clear conversation</strong> removes chat messages.</li>
+    <li>Deleting the app removes its kitchen data from that iPhone.</li>
+  </ul>
+  <p>These steps do not cancel an Apple subscription. They also do not remove records on our server or at RevenueCat. To ask about or delete those records, email <a href="mailto:truespanmedia@gmail.com">truespanmedia@gmail.com</a>. Tell us roughly when you used Fridge Scan or Coach so we can find the records. We use your email only to answer your request. Please leave out passwords, payment details, and photos.</p>
+
+  <h2>Children</h2>
   <p>Beast Kitchen is intended for a general audience and is not directed to children under 13.</p>
-  <p>Privacy contact: Uğur Kılıç, <a href="mailto:truespanmedia@gmail.com">truespanmedia@gmail.com</a>.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If the app's data use changes, we will update this page and the date at the top. Questions: <a href="mailto:truespanmedia@gmail.com">truespanmedia@gmail.com</a>.</p>
+  <p><a href="support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></p>
 </main>
 </body>
 </html>
